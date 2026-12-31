@@ -1,5 +1,27 @@
-import React from 'react';
-import styles from './Skills.module.css';
+import styles from './Skills.module.css'
+
+const skillGroups = [
+  {
+    title: '게임 개발',
+    description: 'Unreal Engine, UMG, Blueprint, C++',
+  },
+  {
+    title: '캐릭터와 모션',
+    description: 'ALS, Unreal Lyra, 캐릭터 이동과 특수 모션',
+  },
+  {
+    title: 'UI와 그래픽',
+    description: 'Flash, ActionScript, ScaleForm, Photoshop',
+  },
+  {
+    title: '웹 개발',
+    description: 'HTML5, CSS, JavaScript',
+  },
+  {
+    title: '협업 도구',
+    description: 'Git, Perforce, JIRA, Confluence, SVN',
+  },
+]
 
 export default function Skills() {
   return (
@@ -7,27 +29,13 @@ export default function Skills() {
       <h1 className={styles.title}>기술 스택</h1>
 
       <div className={styles.grid}>
-        <div className={styles.card}>
-          <h3>게임 개발</h3>
-          <p>Unreal Engine(UMG, Blueprint), VisualStudio, C++</p>
-        </div>
-
-        <div className={styles.card}>
-          <h3>그래픽</h3>
-          <p>Adobe Animate(Flash), ActionScript, ScaleForm, Adobe Photoshop</p>
-        </div>
-
-        <div className={styles.card}>
-          <h3>웹 기술</h3>
-          <p>HTML5, CSS, JavaScript</p>
-        </div>
-
-        <div className={styles.card}>
-          <h3>협업 및 버전 관리</h3>
-          <p>GIT, Perforce, JIRA, Confluence, SVN</p>
-        </div>
+        {skillGroups.map((skill) => (
+          <article key={skill.title} className={styles.card}>
+            <h2>{skill.title}</h2>
+            <p>{skill.description}</p>
+          </article>
+        ))}
       </div>
     </section>
-  );
+  )
 }
-
