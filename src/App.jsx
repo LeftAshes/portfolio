@@ -3,7 +3,8 @@ import About from './pages/About.jsx'
 import Career from './pages/Career.jsx'
 import Projects from './pages/Projects.jsx'
 import Skills from './pages/Skills.jsx'
-import Game from './pages/Game.jsx'
+import { lazy, Suspense } from 'react'
+const Game = lazy(() => import('./pages/Game.jsx'))
 import styles from './App.module.css'
 
 const navigation = [
@@ -41,7 +42,7 @@ export default function App() {
           <Route path="/career" element={<Career />} />
           <Route path="/skills" element={<Skills />} />
           <Route path="/projects" element={<Projects />} />
-          <Route path="/game" element={<Game />} />
+          <Route path="/game" element={<Suspense fallback={<p>게임 화면을 준비하고 있어요…</p>}><Game /></Suspense>} />
         </Routes>
       </main>
     </div>

@@ -1,7 +1,8 @@
-.container { max-width: 900px; margin: 2rem auto; padding: 2rem; color: #242321; }
-.title { font-size: 2.75rem; color: #242321; margin-bottom: 2.5rem; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; }
-.card { background: #fffdf9; padding: 1.5rem; border: 1px solid #e5ded5; border-radius: 14px; transition: transform .2s ease, border-color .2s ease; }
-.card:hover { transform: translateY(-4px); border-color: #b65336; }
-.card h2, .card h3 { color: #b65336; font-size: 1.2rem; margin-top: 0; }
-.card p { color: #746e67; line-height: 1.7; }
+.container { max-width: 900px; margin: 2rem auto; padding: 3rem; background: #fffdf9; border: 1px solid #d9e1e6; border-radius: 14px; color: #242321; box-shadow: 0 12px 35px rgba(49,84,107,.08); }
+.title { font-size: clamp(2.2rem, 5vw, 2.75rem); color: #242321; margin: 0 0 2.5rem; letter-spacing: -.035em; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.card { min-height: 140px; background: #fff; padding: 1.5rem; border: 1px solid #d9e1e6; border-radius: 12px; transition: transform .2s ease, border-color .2s ease; }
+.card:hover { transform: translateY(-3px); border-color: #31546b; }
+.card h2, .card h3 { color: #31546b; font-size: 1.12rem; margin: 0 0 .75rem; }
+.card p { color: #746e67; line-height: 1.7; margin-bottom: 0; }
+@media (max-width: 680px) { .container { padding: 1.5rem; } }
