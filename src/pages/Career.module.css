@@ -1,69 +1,8 @@
-.container {
-  max-width: 720px;
-  margin: 3rem auto;
-  padding: 2rem 2.5rem;
-  background-color: #f9fafb;
-  border-radius: 12px;
-  color: #111827;
-  font-family: 'Inter', 'Noto Sans KR', sans-serif;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
-  line-height: 1.7;
-}
-
-.title {
-  font-size: 2.75rem;
-  font-weight: 800;
-  color: #2563eb;
-  margin-bottom: 2.5rem;
-  text-align: center;
-  letter-spacing: -0.02em;
-}
-
-.job {
-  margin-bottom: 2.5rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid #e5e7eb;
-}
-
-.company {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #1f2937;
-  margin-bottom: 0.4rem;
-}
-
-.period {
-  font-size: 1rem;
-  color: #6b7280;
-  margin-bottom: 1rem;
-  font-style: italic;
-}
-
-.responsibilities {
-  list-style-type: disc;
-  padding-left: 1.5rem;
-  font-size: 1.125rem;
-  color: #374151;
-}
-
-.overseas {
-  margin-top: 3rem;
-  padding-top: 1.5rem;
-  border-top: 2px solid #2563eb;
-}
-
-.subtitle {
-  font-size: 1.75rem;
-  font-weight: 700;
-  color: #2563eb;
-  margin-bottom: 0.75rem;
-}
-
-.link {
-  color: #2563eb;
-  text-decoration: underline;
-}
-
-.link:hover {
-  color: #1e40af;
-}
+.container { max-width: 900px; margin: 2rem auto; padding: 2rem; color: #242321; line-height: 1.7; }
+.title { font-size: 2.75rem; color: #242321; margin-bottom: 2.5rem; }
+.sectionTitle { color: #b65336; font-size: 1.5rem; margin: 2rem 0 1.5rem; }
+.job { margin-bottom: 2rem; padding: 1.5rem; background: #fffdf9; border: 1px solid #e5ded5; border-radius: 14px; }
+.company { color: #242321; font-size: 1.35rem; margin: 0 0 .35rem; }
+.period { color: #9a9188; margin: 0 0 1rem; }
+.responsibilities { color: #746e67; padding-left: 1.3rem; }
+.overseas { margin-top: 2rem; padding: 1.5rem; border-top: 2px solid #b65336; color: #746e67; }

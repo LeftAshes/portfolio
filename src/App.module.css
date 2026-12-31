@@ -1,76 +1,10 @@
-.app {
-  min-height: 100vh;
-  background: #f5f2ec;
-  color: #242321;
-  font-family: 'Inter', 'Noto Sans KR', sans-serif;
-}
-
-.header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  padding: 1rem;
-  background: #fffdf9;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
-  backdrop-filter: blur(14px);
-}
-
-.brand { position: absolute; left: 1.5rem; top: 0.8rem; display: flex; gap: .55rem; align-items: baseline; color: #fff; font-weight: 800; letter-spacing: .08em; }
-.brand small { color: #7dd3fc; font-size: .62rem; letter-spacing: .12em; }
-
-.nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 1.25rem 2.5rem;
-  max-width: 960px;
-  margin: 0 auto;
-  font-weight: 700;
-}
-
-.link,
-.activeLink {
-  padding: 0.25rem 0;
-  color: #746e67;
-  text-decoration: none;
-  font-size: 1.125rem;
-  transition: color 0.2s ease, border-color 0.2s ease;
-}
-
-.link:hover,
-.link:focus-visible {
-  color: #b65336;
-}
-
-.activeLink {
-  color: #242321;
-  border-bottom: 2px solid #b65336;
-}
-
-.main {
-  width: min(100% - 2rem, 960px);
-  margin: 0 auto;
-  padding: 2rem 0 4rem;
-}
-
-@media (max-width: 600px) {
-  .header {
-    padding: 0.75rem;
-  }
-
-  .brand { position: static; justify-content: center; margin-bottom: .65rem; }
-
-  .nav {
-    gap: 0.75rem 1.25rem;
-  }
-
-  .link,
-  .activeLink {
-    font-size: 1rem;
-  }
-
-  .main {
-    width: min(100% - 1.5rem, 960px);
-    padding-top: 1.5rem;
-  }
-}
+.app { min-height: 100vh; background: #f5f2ec; color: #242321; font-family: 'Inter', 'Noto Sans KR', sans-serif; }
+.header { position: sticky; top: 0; z-index: 10; padding: 1rem; background: #fffdf9; border-bottom: 1px solid #ded8cf; }
+.brand { position: absolute; left: 1.5rem; top: .8rem; display: flex; gap: .55rem; align-items: baseline; color: #242321; font-weight: 800; letter-spacing: .08em; }
+.brand small { color: #b65336; font-size: .62rem; letter-spacing: .12em; }
+.nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 1.25rem 2.5rem; max-width: 960px; margin: 0 auto; font-weight: 700; }
+.link, .activeLink { padding: .25rem 0; color: #746e67; text-decoration: none; font-size: 1.125rem; transition: color .2s ease, border-color .2s ease; }
+.link:hover, .link:focus-visible { color: #b65336; }
+.activeLink { color: #242321; border-bottom: 2px solid #b65336; }
+.main { width: min(100% - 2rem, 960px); margin: 0 auto; padding: 2rem 0 4rem; }
+@media (max-width: 600px) { .header { padding: .75rem; } .brand { position: static; justify-content: center; margin-bottom: .65rem; } .nav { gap: .75rem 1.25rem; } .link, .activeLink { font-size: 1rem; } .main { width: min(100% - 1.5rem, 960px); padding-top: 1.5rem; } }

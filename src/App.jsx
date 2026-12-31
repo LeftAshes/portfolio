@@ -16,7 +16,7 @@ export default function App() {
   return (
     <div className={styles.app}>
       <header className={styles.header}>
-        <div className={styles.brand}><span>CMH</span><small>GAME CLIENT DEVELOPER</small></div>
+        <div className={styles.brand}><span>최민호</span><small>GAME CLIENT DEVELOPER</small></div>
         <nav className={styles.nav} aria-label="주요 메뉴">
           {navigation.map(({ to, label, end }) => (
             <NavLink
