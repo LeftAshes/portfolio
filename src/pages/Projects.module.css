@@ -4,7 +4,6 @@
 .list { list-style: none; padding: 0; color: #cbd5e1; }
 .item { margin-bottom: 1.5rem; padding: 1.5rem; background: #111a31; border: 1px solid rgba(148,163,184,.14); border-radius: 14px; transition: transform .2s ease, border-color .2s ease; }
 .item:hover { transform: translateY(-4px); border-color: #38bdf8; }
-.projectVisual { display: grid; place-items: center; height: 120px; margin-bottom: 1rem; border-radius: 10px; background: linear-gradient(135deg, #164e63, #312e81); color: rgba(255,255,255,.75); font-size: 2.5rem; font-weight: 900; }
 .projectName { font-size: 1.25rem; color: #f8fafc; margin: 0 0 .5rem; }
 .description { line-height: 1.7; }
 .highlight { color: #7dd3fc; font-weight: 600; }

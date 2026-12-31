@@ -1,7 +1,7 @@
 .app {
   min-height: 100vh;
-  background: #0b1020;
-  color: #e5e7eb;
+  background: #f5f2ec;
+  color: #242321;
   font-family: 'Inter', 'Noto Sans KR', sans-serif;
 }
 
@@ -10,7 +10,7 @@
   top: 0;
   z-index: 10;
   padding: 1rem;
-  background: rgba(11, 16, 32, 0.92);
+  background: #fffdf9;
   border-bottom: 1px solid rgba(148, 163, 184, 0.16);
   backdrop-filter: blur(14px);
 }
@@ -31,7 +31,7 @@
 .link,
 .activeLink {
   padding: 0.25rem 0;
-  color: #94a3b8;
+  color: #746e67;
   text-decoration: none;
   font-size: 1.125rem;
   transition: color 0.2s ease, border-color 0.2s ease;
@@ -39,12 +39,12 @@
 
 .link:hover,
 .link:focus-visible {
-  color: #7dd3fc;
+  color: #b65336;
 }
 
 .activeLink {
-  color: #ffffff;
-  border-bottom: 2px solid #7dd3fc;
+  color: #242321;
+  border-bottom: 2px solid #b65336;
 }
 
 .main {
