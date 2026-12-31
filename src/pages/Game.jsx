@@ -176,7 +176,7 @@ export default function Game() {
   const worldRef = useRef(null)
   const [round, setRound] = useState(0)
   const [removed, setRemoved] = useState(0)
-  const [time, setTime] = useState(180)
+  const [time, setTime] = useState(0)
   const [phase, setPhase] = useState('ready')
   const [message, setMessage] = useState('블록 더미 안에 숨은 I자 블록을 찾아보세요.')
   const [board, setBoard] = useState(() => Array.from({ length: BOARD_H }, () => Array(BOARD_W).fill(null)))
@@ -184,16 +184,13 @@ export default function Game() {
   const [cleared, setCleared] = useState(0)
 
   const startGame = useCallback(() => {
-    setRound((n) => n + 1); setRemoved(0); setCleared(0); setBoard(Array.from({ length: BOARD_H }, () => Array(BOARD_W).fill(null))); setHeld(null); setTime(180); setPhase('playing')
+    setRound((n) => n + 1); setRemoved(0); setCleared(0); setBoard(Array.from({ length: BOARD_H }, () => Array(BOARD_W).fill(null))); setHeld(null); setTime(0); setPhase('playing')
     setMessage('블록을 선택하고 치우면서 I자 블록을 찾으세요.')
   }, [])
 
   useEffect(() => {
     if (phase !== 'playing') return undefined
-    const timer = window.setInterval(() => setTime((value) => {
-      if (value <= 1) { setPhase('timeup'); setMessage('시간이 다 됐어요. 다시 한 번 찾아볼까요?'); return 0 }
-      return value - 1
-    }), 1000)
+    const timer = window.setInterval(() => setTime((value) => value + 1), 1000)
     return () => window.clearInterval(timer)
   }, [phase, round])
 
@@ -226,7 +223,7 @@ export default function Game() {
     for (let y = BOARD_H - 1; y >= 0; y -= 1) if (next[y].every(Boolean)) { next.splice(y, 1); next.unshift(Array(BOARD_W).fill(null)); rows += 1; y += 1 }
     worldRef.current?.placeCarried()
     setBoard(next); setHeld(null); setCleared((n) => n + rows)
-    if (held.target && rows) { setPhase('won'); setMessage(`찾았다! 줄 ${rows}개를 지웠어요. ${formattedTime} 남기고 성공!`) }
+    if (held.target && rows) { setPhase('won'); setMessage(`찾았다! 줄 ${rows}개를 지웠어요. ${formattedTime} 걸렸어요.`) }
     else setMessage(rows ? `${rows}줄을 지웠어요. 남은 블록을 찾아보세요.` : held.target ? 'I자 조각을 놓았어요. 다른 칸도 채워 줄을 완성하세요.' : '놓았어요. 가로줄이 꽉 차면 블록이 사라집니다.')
   }
   const formattedTime = `${String(Math.floor(time / 60)).padStart(2, '0')}:${String(time % 60).padStart(2, '0')}`
@@ -243,11 +240,11 @@ export default function Game() {
   return (
     <section className={styles.page}>
       <header className={styles.heading}>
-        <div className={styles.titleGroup}><p className={styles.eyebrow}>PORTFOLIO PLAYGROUND / 3D SEARCH</p><div className={styles.gameLogo} aria-label="블록 더미 속 조각 찾기"><span className={styles.logoIcon}><i /><i /><i /><i /></span><h1><span>블록 더미 속</span><span>조각 찾기</span></h1></div><p>{message}</p></div>
+        <div className={styles.titleGroup}><p className={styles.eyebrow}>PORTFOLIO PLAYGROUND / 3D SEARCH</p><div className={styles.gameLogo} aria-label="Lㅗㄹ 가져가"><span className={styles.logoLetters}><span className={styles.lGlyph} aria-label="L"><i /><i /><i /></span><span className={styles.oGlyph} aria-label="ㅗ"><i /><i /><i /></span><span className={styles.rieulGlyph} aria-label="ㄹ"><i /><i /><i /><i /></span><span className={styles.blockGlyph} aria-label="네모 블록"><i /><i /><i /><i /></span></span><h1>가져가</h1></div><p>{message}</p></div>
         <button className={styles.action} onClick={startGame}>{phase === 'ready' ? '게임 시작' : '다시 시작'}</button>
       </header>
       <div className={styles.stats} aria-label="게임 현황">
-        <div><span>남은 시간</span><strong className={time < 30 && phase === 'playing' ? styles.urgent : ''}>{formattedTime}</strong></div>
+        <div><span>걸린 시간</span><strong>{formattedTime}</strong></div>
         <div><span>치운 블록</span><strong>{removed}</strong></div>
         <div><span>지운 줄</span><strong>{cleared}</strong></div>
         <div><span>목표</span><strong>I자 블록 1개</strong></div>
