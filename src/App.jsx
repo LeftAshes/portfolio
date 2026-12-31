@@ -3,6 +3,7 @@ import About from './pages/About.jsx'
 import Career from './pages/Career.jsx'
 import Projects from './pages/Projects.jsx'
 import Skills from './pages/Skills.jsx'
+import Game from './pages/Game.jsx'
 import styles from './App.module.css'
 
 const navigation = [
@@ -10,6 +11,7 @@ const navigation = [
   { to: '/career', label: '경력사항' },
   { to: '/skills', label: '기술 스택' },
   { to: '/projects', label: '참여 프로젝트' },
+  { to: '/game', label: '3D 게임' },
 ]
 
 export default function App() {
@@ -39,6 +41,7 @@ export default function App() {
           <Route path="/career" element={<Career />} />
           <Route path="/skills" element={<Skills />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/game" element={<Game />} />
         </Routes>
       </main>
     </div>
