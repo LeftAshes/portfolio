@@ -1,32 +1,38 @@
 .container {
-	max-width: 720px;
-	margin: 3rem auto;
-	padding: 2rem 2.5rem;
-	background-color: #f9fafb;
+	max-width: 900px;
+	margin: 2rem auto;
+	padding: 3.5rem;
+	background: linear-gradient(145deg, #111a31, #0f172a);
 	border-radius: 12px;
-	color: #111827;
+	color: #e5e7eb;
 	font-family: 'Inter', 'Noto Sans KR', sans-serif;
-	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.28);
 	line-height: 1.7;
 }
 
 .title {
-	font-size: 2.75rem;
+	font-size: clamp(2.4rem, 6vw, 4.5rem);
 	font-weight: 800;
-	color: #2563eb;
+	color: #f8fafc;
 	margin-bottom: 2.5rem;
-	text-align: center;
+	text-align: left;
 	letter-spacing: -0.02em;
 }
+
+.hero { padding: 1rem 0 3rem; border-bottom: 1px solid rgba(148,163,184,.18); }
+.eyebrow { color: #7dd3fc; font-size: .78rem; font-weight: 800; letter-spacing: .18em; }
+.title span { color: #7dd3fc; }
+.lead { color: #cbd5e1; font-size: 1.2rem; }
+.panel { display: grid; grid-template-columns: 1fr 1.4fr; gap: 2rem; align-items: start; }
 
 .personalInfo {
 	font-size: 1.125rem;
 	margin-bottom: 2rem;
-	color: #374151;
+	color: #cbd5e1;
 }
 
 .link {
-	color: #2563eb;
+	color: #7dd3fc;
 	text-decoration: underline;
 }
 
@@ -49,9 +55,11 @@
 	list-style-type: disc;
 	padding-left: 1.5rem;
 	font-size: 1.125rem;
-	color: #374151;
+	color: #cbd5e1;
 }
 
 .warp {
 	white-space: pre-line
 }
+
+@media (max-width: 680px) { .container { padding: 1.5rem; } .panel { display: block; } .title { text-align: left; } }

@@ -3,7 +3,11 @@ import styles from './About.module.css'
 export default function About() {
   return (
     <section className={styles.container}>
-      <h1 className={styles.title}>소개</h1>
+      <div className={styles.hero}>
+        <p className={styles.eyebrow}>PORTFOLIO / 2026</p>
+        <h1 className={styles.title}>게임을 움직이고,<br /><span>화면을 완성합니다.</span></h1>
+        <p className={styles.lead}>Unreal Engine 기반 게임 클라이언트 개발자 최민호입니다.</p>
+      </div>
 
       <div className={styles.personalInfo}>
         <p><strong>최민호</strong> / 게임 클라이언트 개발자</p>
@@ -16,7 +20,7 @@ export default function About() {
         <p>활동 지역: 서울</p>
       </div>
 
-      <section className={styles.section}>
+      <section className={`${styles.section} ${styles.panel}`}>
         <h2 className={styles.subtitle}>학력</h2>
         <ul className={styles.list}>
           <li>

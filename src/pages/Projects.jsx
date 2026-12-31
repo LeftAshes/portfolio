@@ -26,6 +26,7 @@ function ProjectList({ projects }) {
     <ul className={styles.list}>
       {projects.map((project) => (
         <li key={project.name} className={styles.item}>
+          <div className={styles.projectVisual} aria-hidden="true">{project.name.slice(0, 2)}</div>
           <h4 className={styles.projectName}>{project.name}</h4>
           <p className={styles.description}>{project.description}</p>
         </li>

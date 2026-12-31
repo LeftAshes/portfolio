@@ -1,7 +1,7 @@
 .app {
   min-height: 100vh;
-  background: #ffffff;
-  color: #111827;
+  background: #0b1020;
+  color: #e5e7eb;
   font-family: 'Inter', 'Noto Sans KR', sans-serif;
 }
 
@@ -10,9 +10,13 @@
   top: 0;
   z-index: 10;
   padding: 1rem;
-  background: #2563eb;
-  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
+  background: rgba(11, 16, 32, 0.92);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  backdrop-filter: blur(14px);
 }
+
+.brand { position: absolute; left: 1.5rem; top: 0.8rem; display: flex; gap: .55rem; align-items: baseline; color: #fff; font-weight: 800; letter-spacing: .08em; }
+.brand small { color: #7dd3fc; font-size: .62rem; letter-spacing: .12em; }
 
 .nav {
   display: flex;
@@ -27,7 +31,7 @@
 .link,
 .activeLink {
   padding: 0.25rem 0;
-  color: #bfdbfe;
+  color: #94a3b8;
   text-decoration: none;
   font-size: 1.125rem;
   transition: color 0.2s ease, border-color 0.2s ease;
@@ -35,12 +39,12 @@
 
 .link:hover,
 .link:focus-visible {
-  color: #ffffff;
+  color: #7dd3fc;
 }
 
 .activeLink {
   color: #ffffff;
-  border-bottom: 3px solid #ffffff;
+  border-bottom: 2px solid #7dd3fc;
 }
 
 .main {
@@ -53,6 +57,8 @@
   .header {
     padding: 0.75rem;
   }
+
+  .brand { position: static; justify-content: center; margin-bottom: .65rem; }
 
   .nav {
     gap: 0.75rem 1.25rem;
