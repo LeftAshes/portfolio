@@ -1,45 +1,70 @@
 .app {
-  background-color: #ffffff; /* 밝고 깔끔한 배경 */
-  color: #111827;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
+  background: #ffffff;
+  color: #111827;
   font-family: 'Inter', 'Noto Sans KR', sans-serif;
 }
 
 .header {
-  background-color: #2563eb; /* 모던 블루 */
-  padding: 1rem 0;
-  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 1rem;
+  background: #2563eb;
   box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
 }
 
 .nav {
-  display: inline-flex;
-  gap: 2.5rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.25rem 2.5rem;
+  max-width: 960px;
+  margin: 0 auto;
   font-weight: 700;
-  font-size: 1.125rem;
 }
 
-.link {
-  color: #bfdbfe; /* 연한 하늘색 */
+.link,
+.activeLink {
+  padding: 0.25rem 0;
+  color: #bfdbfe;
   text-decoration: none;
   font-size: 1.125rem;
-  outline: none;
-  transition: color 0.25s ease;
-  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
 }
 
-.link:hover {
-  color: #93c5fd; /* 밝은 하늘색 */
+.link:hover,
+.link:focus-visible {
+  color: #ffffff;
 }
 
 .activeLink {
-  color: #ffffff; /* 흰색 */
-  text-decoration: none;
-  font-size: 1.125rem;
-  outline: none;
+  color: #ffffff;
   border-bottom: 3px solid #ffffff;
-  padding-bottom: 4px;
-  cursor: default;
+}
+
+.main {
+  width: min(100% - 2rem, 960px);
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 0.75rem;
+  }
+
+  .nav {
+    gap: 0.75rem 1.25rem;
+  }
+
+  .link,
+  .activeLink {
+    font-size: 1rem;
+  }
+
+  .main {
+    width: min(100% - 1.5rem, 960px);
+    padding-top: 1.5rem;
+  }
 }
